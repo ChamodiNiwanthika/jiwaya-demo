@@ -1,0 +1,28 @@
+div.head {
+    font-size: 40px;
+    text-align: center;
+    font-weight: bold;
+    background-color: black;
+    color: white;
+}
+div.title {
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    background-color: black;
+    color: white;
+}
+li{
+    line-height: 1cm;
+    font-size: 18px;
+}
+h3{
+    font-size: 20px;
+}
+div.padding{
+    padding-top: 10px;
+    padding-right: 50px;
+    padding-bottom: 30px;
+    padding-left: 50px;
+    background-color: rgb(241, 209, 209);
+}

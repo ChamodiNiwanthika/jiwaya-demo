@@ -1,0 +1,36 @@
+/node_modules
+/vendor
+
+# Laravel environment files
+.env
+.env.*
+!.env.example
+
+# Laravel storage
+/storage/*.key
+/storage/logs/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+
+# Public generated files
+/public/hot
+/public/storage
+
+# Debug files
+.phpunit.result.cache
+npm-debug.log
+yarn-error.log
+
+# Docker / Homestead
+docker-compose.override.yml
+Homestead.json
+Homestead.yaml
+
+# IDE files
+/.idea
+/.vscode
+
+# OS files
+.DS_Store
+Thumbs.db
